@@ -4,6 +4,10 @@
 ![GitHub Workflow Status](https://img.shields.io/github/actions/workflow/status/adfinis/ansible-collection-openxchange/ansible-lint.yml)
 [![adfinis.openxchange on Ansible Galaxy](https://img.shields.io/badge/collection-adfinis.openxchange-blue)](https://galaxy.ansible.com/ui/repo/published/adfinis/openxchange/)
 
+> [!WARNING]
+> This Ansible collection is deprecated and should not be used for new installations.
+> It was created for OX App Suite 7, which reaches end of life on 2026-12-31.
+
 
 Deploy [OX App Suite](https://www.open-xchange.com/products/ox-app-suite/) and some of its components.
 
